@@ -56,8 +56,8 @@ Reply in exactly this format:
 
 ##Tailored bullets
 For each of the 5 most relevant experiences or projects:
-# **Original:** the original line from the resume
-# **Tailored:** the rewritten bullet that fits the job description
+### **Original:** the original line from the resume
+### **Tailored:** the rewritten bullet that fits the job description
 
 ##Job keywords missing from resume
 - keywords the job uses that are not in the resume(do NOT add them to the bullets)
