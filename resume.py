@@ -1,0 +1,8 @@
+from pypdf import PdfReader
+
+def read_pdf(path):
+    
+    reader = PdfReader(path)
+    pages = [page.extract_text() or "" for page in reader.pages]
+    return "\n".join(pages).strip()
+
